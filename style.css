@@ -1,0 +1,539 @@
+style.css
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #f4f7fb;
+    color: #1f2937;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 25px;
+}
+
+.header{
+    min-height: 100vh;
+    background: linear-gradient(
+        rgba(15,23,42,0.85),
+        rgba(15,23,42,0.85)
+    ),
+    url("imagenes/utperrones.jpeg");
+
+    background-position: center;
+    background-size: cover;
+    color: white;
+
+    animation: fade 1.2s ease;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+}
+
+.logo{
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.navbar ul{
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li{
+    margin-left: 25px;
+}
+
+.navbar ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover{
+    color: #60a5fa;
+}
+
+.header-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 85vh;
+    gap: 50px;
+}
+
+.header-txt{
+    width: 55%;
+}
+
+.empresa{
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    padding: 8px 18px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    backdrop-filter: blur(10px);
+}
+
+.header-txt h1{
+    font-size: 58px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.header-txt p{
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    color: #d1d5db;
+}
+
+.btn-1{
+    display: inline-block;
+    padding: 15px 35px;
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #60a5fa
+    );
+
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    margin-top: 15px;
+    transition: 0.4s;
+    font-weight: 600;
+}
+
+.btn-1:hover{
+    transform: translateY(-4px);
+    box-shadow: 0px 10px 25px rgba(37,99,235,0.4);
+}
+
+.header-img{
+    width: 45%;
+    display: flex;
+    justify-content: center;
+}
+
+.header-img img{
+    width: 100%;
+    max-width: 430px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 25px;
+
+    box-shadow: 0px 15px 35px rgba(0,0,0,0.35);
+
+    transition: 0.5s;
+}
+
+.header-img img:hover{
+    transform: scale(1.03);
+}
+
+.info{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: -70px;
+    margin-bottom: 80px;
+    flex-wrap: wrap;
+}
+
+.info-card{
+    background: white;
+    width: 320px;
+    padding: 35px;
+    border-radius: 25px;
+
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.08);
+
+    transition: 0.4s;
+}
+
+.info-card:hover{
+    transform: translateY(-10px);
+}
+
+.info-card h3{
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #2563eb;
+}
+
+.info-card p{
+    line-height: 1.7;
+    color: #4b5563;
+}
+
+@keyframes fade{
+
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px){
+
+    .header-content{
+        flex-direction: column;
+        text-align: center;
+        padding-top: 40px;
+        padding-bottom: 50px;
+    }
+
+    .header-txt{
+        width: 100%;
+    }
+
+    .header-img{
+        width: 100%;
+    }
+
+    .header-img img{
+        max-width: 340px;
+        height: 250px;
+    }
+
+    .header-txt h1{
+        font-size: 42px;
+    }
+
+    .navbar ul{
+        display: none;
+    }
+
+}
+
+CSS
+
+Pega esto AL FINAL de tu "style.css"
+
+.entrevista{
+    padding: 100px 0;
+}
+
+.entrevista-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.entrevista-img{
+    width: 45%;
+}
+
+.entrevista-img img{
+    width: 100%;
+    max-width: 450px;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0px 15px 35px rgba(0,0,0,0.15);
+    transition: 0.5s;
+}
+
+.entrevista-img img:hover{
+    transform: scale(1.03);
+}
+
+.entrevista-text{
+    width: 55%;
+}
+
+.subtitulo{
+    display: inline-block;
+    background: #dbeafe;
+    color: #2563eb;
+    padding: 8px 18px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.entrevista-text h2{
+    font-size: 45px;
+    margin-bottom: 25px;
+    color: #111827;
+}
+
+.entrevista-text p{
+    line-height: 1.8;
+    margin-bottom: 18px;
+    color: #4b5563;
+}
+
+.beneficios{
+    margin-top: 30px;
+}
+
+.beneficio{
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    margin-bottom: 15px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.06);
+    transition: 0.4s;
+}
+
+.beneficio:hover{
+    transform: translateX(8px);
+}
+
+.beneficio h3{
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.galeria{
+    padding-bottom: 100px;
+}
+
+.galeria-text{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.galeria-text h2{
+    font-size: 45px;
+    margin-top: 15px;
+}
+
+.galeria-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.galeria-grid img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 25px;
+    transition: 0.5s;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+}
+
+.galeria-grid img:hover{
+    transform: scale(1.03);
+}
+
+.estadisticas{
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #1e3a8a
+    );
+
+    padding: 80px 0;
+}
+
+.estadisticas-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+}
+
+.estadistica-card{
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+    transition: 0.4s;
+}
+
+.estadistica-card:hover{
+    transform: translateY(-10px);
+}
+
+.estadistica-card h3{
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.estadistica-card p{
+    font-size: 18px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px){
+
+    .entrevista-container{
+        flex-direction: column;
+    }
+
+    .entrevista-img,
+    .entrevista-text{
+        width: 100%;
+        text-align: center;
+    }
+
+    .entrevista-img img{
+        max-width: 340px;
+        height: 260px;
+    }
+
+    .entrevista-text h2{
+        font-size: 35px;
+    }
+
+    .galeria-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .estadisticas-container{
+        grid-template-columns: 1fr;
+    }
+
+}
+.encuesta{
+    padding: 100px 0;
+}
+
+.encuesta-title{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.encuesta-title h2{
+    font-size: 45px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.encuesta-title p{
+    color: #6b7280;
+}
+
+#formularioEncuesta{
+    background: white;
+    padding: 50px;
+    border-radius: 25px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.08);
+}
+
+.input-group{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+#formularioEncuesta input,
+#formularioEncuesta select{
+    width: 100%;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.pregunta{
+    margin-bottom: 25px;
+}
+
+.pregunta label{
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.panel-admin{
+    padding-bottom: 100px;
+}
+
+.panel-title{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.panel-title h2{
+    font-size: 45px;
+}
+
+table{
+    width: 100%;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    border-collapse: collapse;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.08);
+}
+
+th{
+    background: #2563eb;
+    color: white;
+    padding: 18px;
+}
+
+td{
+    padding: 18px;
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tr:hover{
+    background: #f3f4f6;
+}
+
+@media(max-width:950px){
+
+    .input-group{
+        grid-template-columns: 1fr;
+    }
+
+    .encuesta-title h2,
+    .panel-title h2{
+        font-size: 35px;
+    }
+
+}
+
+footer{
+    background: #111827;
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.footer h2{
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.footer p{
+    margin-top: 10px;
+    color: #d1d5db;
+}
+
+html{
+    scroll-behavior: smooth;
+}
